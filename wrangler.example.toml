@@ -1,0 +1,12 @@
+name = "anonymous-bot"
+main = "src/index.js"
+compatibility_date = "2024-11-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "anonymous-bot-db"
+database_id = "YOUR_D1_DATABASE_ID"
+
+# Secrets (do not put real values here):
+#   npx wrangler secret put BOT_TOKEN
+#   npx wrangler secret put ADMIN_ID
